@@ -12,28 +12,28 @@
       "filterable": 0
     },
     {
-      "key": "hnzy",
-      "name": "红牛资源",
+      "key": "gszy",
+      "name": "光速资源",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "lzzy",
-      "name": "量子资源",
+      "key": "zy360",
+      "name": "360资源",
       "type": 1,
-      "api": "https://lzizy.net/api.php/provide/vod/",
+      "api": "https://360zyzz.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "bdzy",
-      "name": "百度资源",
+      "key": "mdzy",
+      "name": "魔都资源",
       "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -55,24 +55,6 @@
   ],
   "rules": [
     {
-      "name": "量子广告",
-      "hosts": [
-        "vip.lz",
-        "hd.lz",
-        ".cdnlz",
-        "lzcdn",
-        "lzv",
-        "lfthirtytwo.com",
-        "lzizy"
-      ],
-      "regex": [
-        "# ppvod-ad-injected[^\\n]*\\r?\\n(?:#EXT-X-DISCONTINUITY\\r?\\n)?(?:#EXTINF:[^\\n]*\\r?\\n[^\\n]+\\r?\\n)+(?:#EXT-X-DISCONTINUITY\\r?\\n?)?",
-        "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXTINF:4(?:\\.0+)?,\\r?\\n\\/[^\\n]+\\r?\\n){2,}#EXT-X-DISCONTINUITY\\r?\\n?",
-        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.433333,[\\s\\S]*?\\r?\\n#EXT-X-DISCONTINUITY\\r?\\n?",
-        "#EXTINF:[^\\n]*\\r?\\n[^\\n]*1o[^\\n]*\\.ts\\r?\\n"
-      ]
-    },
-    {
       "name": "非凡广告",
       "hosts": [
         "ffzy"
@@ -85,23 +67,37 @@
       ]
     },
     {
-      "name": "红牛广告",
+      "name": "光速广告",
       "hosts": [
-        "bfvvs.com",
-        "hongniuzy"
+        "gsuus.com",
+        "gszyi.com"
       ],
       "regex": [
+        "#EXT-X-DISCONTINUITY\\r?\\n#EXT-X-KEY:METHOD=NONE\\r?\\n(?:#EXTINF:[^\\n]*\\r?\\n[^\\n]+\\r?\\n)+",
         "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXTINF:[^\\n]*\\r?\\n[^\\n]*\\.ts\\r?\\n){2,12}#EXT-X-DISCONTINUITY\\r?\\n?"
       ]
     },
     {
-      "name": "百度广告",
+      "name": "360广告",
       "hosts": [
-        "bdzybf",
-        "apibdzy"
+        "maowushi.com",
+        "360zyx.vip",
+        "360zy"
       ],
       "regex": [
-        "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXTINF:[^\\n]*\\r?\\n[^\\n]*\\.(?:ts|jpeg|jpg)\\r?\\n){2,12}#EXT-X-DISCONTINUITY\\r?\\n?"
+        "#EXT-X-DISCONTINUITY\\r?\\n#EXT-X-KEY:METHOD=NONE\\r?\\n(?:#EXTINF:[^\\n]*\\r?\\n[^\\n]+\\r?\\n)+",
+        "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXTINF:[^\\n]*\\r?\\n[^\\n]*\\.ts\\r?\\n){2,12}#EXT-X-DISCONTINUITY\\r?\\n?"
+      ]
+    },
+    {
+      "name": "魔都广告",
+      "hosts": [
+        "modujx17.com",
+        "moduapi"
+      ],
+      "regex": [
+        "#EXT-X-DISCONTINUITY\\r?\\n#EXT-X-KEY:METHOD=NONE\\r?\\n(?:#EXTINF:[^\\n]*\\r?\\n[^\\n]+\\r?\\n)+",
+        "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXTINF:[^\\n]*\\r?\\n[^\\n]*\\.ts\\r?\\n){2,12}#EXT-X-DISCONTINUITY\\r?\\n?"
       ]
     }
   ],
