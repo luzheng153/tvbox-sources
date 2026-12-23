@@ -24,6 +24,8 @@ var SITES = {
     name: "厂长资源",
     host: "https://www.4kcz.com",
     classes: [
+      {type_id: "gcj", type_name: "国产剧"},
+      {type_id: "fanju", type_name: "日本番剧"},
       {type_id: "zuixindianying", type_name: "电影·最新"},
       {type_id: "gaofenyingshi", type_name: "电影·高分"},
       {type_id: "dbtop250", type_name: "电影·豆瓣Top250"},
@@ -37,8 +39,6 @@ var SITES = {
       {type_id: "movie_bt_tags/kubu", type_name: "电影·恐怖"},
       {type_id: "movie_bt_tags/juqing", type_name: "电影·剧情"},
       {type_id: "movie_bt_tags/aiqing", type_name: "电影·爱情"},
-      {type_id: "gcj", type_name: "国产剧"},
-      {type_id: "fanju", type_name: "日本番剧"},
       {type_id: "dongmanjuchangban", type_name: "剧场版"}
     ]
   },
@@ -46,8 +46,8 @@ var SITES = {
     name: "茶杯狐",
     host: "https://www.cupfox.in",
     classes: [
-      {type_id: "movie", type_name: "电影"},
       {type_id: "anime", type_name: "动漫"},
+      {type_id: "movie", type_name: "电影"},
       {type_id: "doc", type_name: "纪录片"}
     ]
   },
@@ -64,6 +64,8 @@ var SITES = {
     name: "雪糕TV",
     host: "https://www.xgitv.com",
     classes: [
+      {type_id: "zilei8", type_name: "国产剧"},
+      {type_id: "dongman", type_name: "动漫"},
       {type_id: "dianying", type_name: "电影"},
       {type_id: "zilei1", type_name: "动作片"},
       {type_id: "zilei2", type_name: "喜剧片"},
@@ -73,15 +75,15 @@ var SITES = {
       {type_id: "zilei6", type_name: "剧情片"},
       {type_id: "zilei7", type_name: "战争片"},
       {type_id: "jilupian", type_name: "纪录片"},
-      {type_id: "zilei8", type_name: "国产剧"},
-      {type_id: "zilei9", type_name: "港台剧"},
-      {type_id: "dongman", type_name: "动漫"}
+      {type_id: "zilei9", type_name: "港台剧"}
     ]
   },
   dsx: {
     name: "大师兄影视",
     host: "https://dsxyxa.com",
     classes: [
+      {type_id: "13", type_name: "国产剧"},
+      {type_id: "4", type_name: "樱花动漫"},
       {type_id: "1", type_name: "电影"},
       {type_id: "6", type_name: "动作片"},
       {type_id: "7", type_name: "喜剧片"},
@@ -91,24 +93,24 @@ var SITES = {
       {type_id: "12", type_name: "战争片"},
       {type_id: "20", type_name: "纪录片"},
       {type_id: "29", type_name: "犯罪片"},
-      {type_id: "13", type_name: "国产剧"},
       {type_id: "14", type_name: "港台剧"},
-      {type_id: "22", type_name: "内地综艺"},
-      {type_id: "4", type_name: "樱花动漫"}
+      {type_id: "22", type_name: "内地综艺"}
     ]
   },
   nu: {
     name: "努努影院",
     host: "https://www.nunuyy5.com",
     classes: [
-      {type_id: "movie", type_name: "电影"},
-      {type_id: "anime", type_name: "动漫"}
+      {type_id: "anime", type_name: "动漫"},
+      {type_id: "movie", type_name: "电影"}
     ]
   },
   fy: {
     name: "飞宇影院",
     host: "http://ntfeiyu.com",
     classes: [
+      {type_id: "13", type_name: "国产剧"},
+      {type_id: "44", type_name: "日韩动漫"},
       {type_id: "1", type_name: "电影"},
       {type_id: "5", type_name: "动作片"},
       {type_id: "6", type_name: "爱情片"},
@@ -121,17 +123,17 @@ var SITES = {
       {type_id: "25", type_name: "谍战片"},
       {type_id: "27", type_name: "悬疑片"},
       {type_id: "28", type_name: "动画片"},
-      {type_id: "13", type_name: "国产剧"},
       {type_id: "14", type_name: "港台剧"},
       {type_id: "39", type_name: "大陆综艺"},
-      {type_id: "43", type_name: "国产动漫"},
-      {type_id: "44", type_name: "日韩动漫"}
+      {type_id: "43", type_name: "国产动漫"}
     ]
   },
   y88: {
     name: "88影视网",
     host: "https://www.88ystv.cc",
     classes: [
+      {type_id: "12", type_name: "国产剧"},
+      {type_id: "31", type_name: "日本动漫"},
       {type_id: "1", type_name: "电影"},
       {type_id: "5", type_name: "动作片"},
       {type_id: "6", type_name: "喜剧片"},
@@ -147,10 +149,8 @@ var SITES = {
       {type_id: "26", type_name: "惊悚片"},
       {type_id: "27", type_name: "动画片"},
       {type_id: "16", type_name: "微电影"},
-      {type_id: "12", type_name: "国产剧"},
       {type_id: "13", type_name: "港台剧"},
-      {type_id: "30", type_name: "国产动漫"},
-      {type_id: "31", type_name: "日本动漫"}
+      {type_id: "30", type_name: "国产动漫"}
     ]
   }
 };
