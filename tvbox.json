@@ -3,84 +3,40 @@
   "wallpaper": "",
   "sites": [
     {
-      "key": "cz",
-      "name": "厂长资源",
-      "type": 3,
-      "api": "./zoo_direct.js?v=3",
+      "key": "ffzy",
+      "name": "非凡资源",
+      "type": 1,
+      "api": "https://ffzy4.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "cz"
+      "filterable": 0
     },
     {
-      "key": "xg",
-      "name": "雪糕TV",
-      "type": 3,
-      "api": "./zoo_direct.js?v=3",
+      "key": "hnzy",
+      "name": "红牛资源",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "xg"
+      "filterable": 0
     },
     {
-      "key": "dsx",
-      "name": "大师兄影视",
-      "type": 3,
-      "api": "./zoo_direct.js?v=3",
+      "key": "lzzy",
+      "name": "量子资源",
+      "type": 1,
+      "api": "https://lzizy.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "dsx"
+      "filterable": 0
     },
     {
-      "key": "cf",
-      "name": "茶杯狐",
-      "type": 3,
-      "api": "./zoo_direct.js?v=3",
+      "key": "bdzy",
+      "name": "百度资源",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "cf"
-    },
-    {
-      "key": "qk",
-      "name": "去看吧动漫",
-      "type": 3,
-      "api": "./zoo_direct.js?v=3",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "qk"
-    },
-    {
-      "key": "nu",
-      "name": "努努影院",
-      "type": 3,
-      "api": "./zoo_direct.js?v=3",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "nu"
-    },
-    {
-      "key": "fy",
-      "name": "飞宇影院",
-      "type": 3,
-      "api": "./zoo_direct.js?v=3",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "fy"
-    },
-    {
-      "key": "y88",
-      "name": "88影视网",
-      "type": 3,
-      "api": "./zoo_direct.js?v=3",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "y88"
+      "filterable": 0
     }
   ],
   "lives": [
@@ -96,6 +52,75 @@
       "url": "./fm10.m3u",
       "epg": ""
     }
+  ],
+  "rules": [
+    {
+      "name": "量子广告",
+      "hosts": [
+        "vip.lz",
+        "hd.lz",
+        ".cdnlz",
+        "lzcdn",
+        "lzv",
+        "lfthirtytwo.com",
+        "lzizy"
+      ],
+      "regex": [
+        "# ppvod-ad-injected[^\\n]*\\r?\\n(?:#EXT-X-DISCONTINUITY\\r?\\n)?(?:#EXTINF:[^\\n]*\\r?\\n[^\\n]+\\r?\\n)+(?:#EXT-X-DISCONTINUITY\\r?\\n?)?",
+        "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXTINF:4(?:\\.0+)?,\\r?\\n\\/[^\\n]+\\r?\\n){2,}#EXT-X-DISCONTINUITY\\r?\\n?",
+        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.433333,[\\s\\S]*?\\r?\\n#EXT-X-DISCONTINUITY\\r?\\n?",
+        "#EXTINF:[^\\n]*\\r?\\n[^\\n]*1o[^\\n]*\\.ts\\r?\\n"
+      ]
+    },
+    {
+      "name": "非凡广告",
+      "hosts": [
+        "ffzy"
+      ],
+      "regex": [
+        "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXTINF:[^\\n]*\\r?\\n[^\\n]*\\.ts\\r?\\n){2,12}#EXT-X-DISCONTINUITY\\r?\\n?",
+        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.666667,[\\s\\S]*?\\r?\\n#EXT-X-DISCONTINUITY\\r?\\n?",
+        "#EXTINF:[^\\n]*\\r?\\n[^\\n]*1170(?:20|32)[^\\n]*\\.ts\\r?\\n",
+        "#EXTINF:[^\\n]*\\r?\\n[^\\n]*116977[^\\n]*\\.ts\\r?\\n"
+      ]
+    },
+    {
+      "name": "红牛广告",
+      "hosts": [
+        "bfvvs.com",
+        "hongniuzy"
+      ],
+      "regex": [
+        "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXTINF:[^\\n]*\\r?\\n[^\\n]*\\.ts\\r?\\n){2,12}#EXT-X-DISCONTINUITY\\r?\\n?"
+      ]
+    },
+    {
+      "name": "百度广告",
+      "hosts": [
+        "bdzybf",
+        "apibdzy"
+      ],
+      "regex": [
+        "#EXT-X-DISCONTINUITY\\r?\\n(?:#EXTINF:[^\\n]*\\r?\\n[^\\n]*\\.(?:ts|jpeg|jpg)\\r?\\n){2,12}#EXT-X-DISCONTINUITY\\r?\\n?"
+      ]
+    }
+  ],
+  "ads": [
+    "pubads.g.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "adservice.google.com",
+    "static.doubleclick.net",
+    "imasdk.googleapis.com",
+    "ads.tencent.com",
+    "gdt.qq.com",
+    "eclick.baidu.com",
+    "pos.baidu.com",
+    "cpro.baidu.com",
+    "union.baidu.com",
+    "adx.ads.oppomobile.com",
+    "ads.mopub.com",
+    "applovin.com",
+    "unityads.unity3d.com"
   ],
   "parses": []
 }
